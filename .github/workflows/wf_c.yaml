@@ -1,0 +1,15 @@
+name: wf_c
+on:
+  workflow_dispatch:
+jobs:
+  job01:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step 01
+        run: echo "29-Dec-2026"
+      - name: Configuration Information
+        run: |
+          echo "${{github.actor}}"
+          echo "${{github.repository}}"
+          echo "${{github.sha}}"
+          echo "${{github.ref}}"
